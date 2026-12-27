@@ -57,15 +57,15 @@ jobs:
             curl --retry 5 -s -f -o "bfdibranches.pck" "https://bfdibranches.com/new/bfdibranches.pck"
             curl --retry 5 -s -f -o "bfdibranches.exe" "https://bfdibranches.com/new/bfdibranches.exe"
             curl --retry 5 -s -f -o "bfdibranches.sh" "https://bfdibranches.com/new/bfdibranches.sh"
-            curl --retry 5 -s -f -o "bfdibranches.x84_64" "https://bfdibranches.com/new/bfdibranches.x84_64"
+            curl --retry 5 -s -f -o "bfdibranches.x84_64" "https://bfdibranches.com/new/bfdibranches.x86_64"
             curl --retry 5 -s -f -o "bfdibranches.app.zip" "https://bfdibranches.com/new/bfdibranches.app.zip"
             if [ -f bfdibranches.pck ]; then
               zip -r -q branches.zip "bfdibranches.pck"
               if [ -f bfdibranches.exe ]; then
                 zip -r -q branches_windows.zip "bfdibranches.exe" "bfdibranches.pck"
               fi
-              if [ -f bfdibranches.x84_64 ] && [ -f bfdibranches.sh ]; then
-                zip -r -q branches_linux.zip "bfdibranches.sh" "bfdibranches.x84_64" "bfdibranches.pck"
+              if [ -f bfdibranches.x86_64 ] && [ -f bfdibranches.sh ]; then
+                zip -r -q branches_linux.zip "bfdibranches.sh" "bfdibranches.x86_64" "bfdibranches.pck"
               fi
               if [ -f bfdibranches.app.zip ]; then
                 unzip bfdibranches.app.zip
