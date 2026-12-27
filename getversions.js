@@ -19,17 +19,17 @@ try {
                 for (var ii = 0; ii < result[i].assets.length; ii++) {
                     console.log(ii)
                     let platformDownload = `<div style="font-size: 14px; color: #94ff9b;"> Platform Specific:<br></div>`
-                    if (result[i].assets[ii].name == "branches_windows.zip") {
+                    if (result[i].assets[ii].name == "branches_linux.zip") {
                         platformDownload = `<a href="${result[i].assets[ii].browser_download_url}">
-                        <img src="images/buttons/windows.png" style="max-width: 40px;">
+                        <img src="images/buttons/linux.png" style="max-width: 40px;">
                         </a>`
                     } else if (result[i].assets[ii].name == "branches_macos.zip") {
                         platformDownload = `<a href="${result[i].assets[ii].browser_download_url}">
                         <img src="images/buttons/macos.png" style="max-width: 40px;">
                         </a>`
-                    } else if (result[i].assets[ii].name == "branches_linux.zip") {
+                    } else if (result[i].assets[ii].name == "branches_windows.zip") {
                         platformDownload = `<a href="${result[i].assets[ii].browser_download_url}">
-                        <img src="images/buttons/linux.png" style="max-width: 40px;">
+                        <img src="images/buttons/windows.png" style="max-width: 40px;">
                         </a>`
                     }
 
