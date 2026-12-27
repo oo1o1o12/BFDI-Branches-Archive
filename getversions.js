@@ -18,7 +18,7 @@ try {
             if (result[i].assets[1] != null) {
                 for (var ii = 0; ii < result[i].assets.length; ii++) {
                     console.log(ii)
-                    let platformDownload = `<div style="font-size: 14px; color: #94ff9b;"> Platform Specific:<br></div>`
+                    let platformDownload = ``
                     if (result[i].assets[ii].name == "branches_linux.zip") {
                         platformDownload = `<a href="${result[i].assets[ii].browser_download_url}">
                         <img src="images/buttons/linux.png" style="max-width: 40px;">
