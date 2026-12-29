@@ -3,7 +3,8 @@ try {
     const response = await fetch(url);
     if (!response.ok) {
         const error = document.getElementById('versionsContainer');
-        error.innerHTML = "<br>An error occurred!!<br>" + response.status;
+	const img = "<img src=\"https://http.cat/" + response.status + "\" alt=\"" + response.status + "\" style=\"max-width: 30%;\">"
+        error.innerHTML = "<br>An error occurred!<br>" + img;
         error.style.color = "#FF474C"
         throw new Error(`${response.status}`);
     }
